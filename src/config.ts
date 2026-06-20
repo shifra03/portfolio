@@ -93,7 +93,7 @@ export const config = {
       title: "Google Business Profile Optimization",
       category: "Local SEO / GMB",
       technologies: "Google Business Profile, Local SEO, Reviews, Posts, Q&A",
-      image: "/images/project-1.webp",
+      image: "/images/project-1.jpeg",
       description:
         "Set up, optimized, and managed Google Business Profile listings for multiple clients with business information updates, category optimization, posts, Q&A, and review management to improve local search visibility.",
     },
@@ -103,7 +103,7 @@ export const config = {
       category: "Technical SEO",
       technologies:
         "Search Console, Screaming Frog, PageSpeed Insights, Broken Link Checks",
-      image: "/images/project-2.webp",
+      image: "/images/project-2.jpeg",
       description:
         "Audited client websites to identify crawl errors, indexing issues, broken links, and site speed problems, then supported implementation fixes that improved search engine accessibility and performance.",
     },
@@ -112,7 +112,7 @@ export const config = {
       title: "On-Page SEO for Multi-Industry Clients",
       category: "On-Page SEO",
       technologies: "Meta Tags, Headers, Internal Linking, URL Structure, Alt Text",
-      image: "/images/project-3.webp",
+      image: "/images/project-3.jpeg",
       description:
         "Executed on-page SEO for e-commerce, insurance, healthcare, local business, and service-based websites, including title tags, descriptions, heading structure, internal links, image optimization, and content updates.",
     },
@@ -121,7 +121,7 @@ export const config = {
       title: "Keyword Research & Competitor Analysis",
       category: "SEO Strategy",
       technologies: "SEMrush, Ahrefs, Moz, Ubersuggest, Google Search Console",
-      image: "/images/project-4.webp",
+      image: "/images/project-4.jpeg",
       description:
         "Researched high-value, low-competition keywords and analyzed competitors to guide SEO strategy, content optimization, and ranking improvement plans for national and international clients.",
     },
@@ -130,7 +130,7 @@ export const config = {
       title: "International SEO Projects",
       category: "SEO / Content Optimization",
       technologies: "SEO, AEO, AI SEO, GEO, Content Strategy, Local Search",
-      image: "/images/project-5.webp",
+      image: "/images/project-5.jpeg",
       description:
         "Handled SEO and on-page optimization projects for clients across India, USA, UK, Canada, Australia, UAE, Jamaica, and New Zealand, improving organic visibility through research-led and content-focused SEO work.",
     },
