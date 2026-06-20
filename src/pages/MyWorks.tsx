@@ -7,12 +7,12 @@ const MyWorks = () => {
     <div className="myworks-page">
       <div className="myworks-header">
         <Link to="/" className="back-button" data-cursor="disable">
-          ← Back to Home
+          Back to Home
         </Link>
         <h1>
-          All <span>Works</span>
+          SEO <span>Work</span>
         </h1>
-        <p>A collection of all my projects and creations</p>
+        <p>A collection of SEO projects, audits, and optimization work</p>
       </div>
 
       <div className="myworks-grid">

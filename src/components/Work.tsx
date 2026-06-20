@@ -86,9 +86,9 @@ const Work = () => {
           <div className="work-box work-box-cta">
             <div className="see-all-works">
               <h3>Want to see more?</h3>
-              <p>Explore all of my projects and creations</p>
+              <p>Explore more SEO projects and client work</p>
               <Link to="/myworks" className="see-all-btn" data-cursor="disable">
-                See All Works →
+                See All Works
               </Link>
             </div>
           </div>
